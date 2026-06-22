@@ -191,3 +191,31 @@ const prompt = require('prompt-sync')({sigint : true});
 // for(let i = 0; i< teks.length; i++){
 //   console.log(teks[i].repeat(5));
 // }
+
+// // Nomor 18
+// let n = 5;
+// for (let i = 1; i <= n; i++) {
+//   console.log("1 x " + i + " = " + (1 * i) + 
+//               "   2 x " + i + " = " + (2 * i));
+// }
+
+// // Nomor 19
+// let data = [10,20,30];
+// let total = 0;
+// for(let i = 0; i < data.length; i ++) {
+//   total += data[i];
+// }
+// let rata = total / data.length;
+// console.log("Jumlah : ", total);
+// console.log("Rata-rata : ", rata)
+
+// // // Nomor 20
+// let n = 8;
+// for (let i = 1; i<= n; i++) {
+//   let baris="";
+//   for (let j = 1; j<= n; j++) {
+//     baris += (i * j) + "\t"
+//   }
+//   console.log(baris)
+// }
+
